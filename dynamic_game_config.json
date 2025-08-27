@@ -1,0 +1,28 @@
+{
+  "id": 231,
+  "icon": "/dynamic_game_ultimate_recruit/icon.jpg",
+  "image": "https://res.cheerfulgames2023.com/sg/res/jpg/98/58/2243b62d34f1e08e89caba0ef06e-y7g3.jpg?x-oss-process=style/hq",
+  "jump_type": "webview",
+  "jump_info": {
+    "url": "http://127.0.0.1:%d/dynamic_game_ultimate_recruit/index.html"
+  },
+  "publisher": "adsenseads",
+  "title": "Ultimate Recruit",
+  "category": "Arcade",
+  "play": 172837,
+  "is_horizontal": 0,
+  "banner_info": {
+    "height": 300,
+    "url": "https://res.cheerfulgames2023.com/sg/res/jpg/fc/74/e4cd9f7bc0362137514c11d4a463-o4q1.jpg?x-oss-process=style/hq",
+    "width": 750
+  },
+  "vertical_info": {
+    "height": 405,
+    "url": "/dynamic_game_ultimate_recruit/vertical.jpg",
+    "width": 300
+  },
+  "desc": "Pack up your gear, it's time to go!",
+  "pictures": [
+    "https://res.cheerfulgames2023.com/sg/res/jpg/fc/74/e4cd9f7bc0362137514c11d4a463-o4q1.jpg?x-oss-process=style/hq"
+  ]
+}
